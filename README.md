@@ -12,13 +12,7 @@ private and share only with the client.
 
 ## ⚠️ Confirm before sending
 
-- **Owner name — Daniel vs David.** Your brief said owners
-  "Daniel & Stuart", so the doc is addressed to **"Stuart &
-  Daniel"**. But bedental.com.au lists the principal dentists as
-  **Dr Stuart Craig and Dr David Heitkonig** — no "Daniel".
-  Please confirm whether the second owner is **Daniel or David**
-  and I'll update in one pass. It appears in the hero, footer,
-  §12 and §16.
+- **Owners confirmed:** Dr Stuart Craig & Dr David Heitkonig — the doc is addressed to "Stuart & David".
 - **Search volumes** in §4.2 are indicative estimates for the
   Gold Coast market — flagged as such in the doc; validate against
   live keyword data at kick-off.
